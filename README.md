@@ -114,3 +114,11 @@ https://hn.algolia.com/api/v1/items/POST_ID
 ## Skill file
 
 Full specification: [`SKILL.md`](./SKILL.md)
+
+---
+
+## License
+
+MIT © 2026 [freecodewu](https://github.com/freecodewu)
+
+See [`LICENSE`](./LICENSE) for details.
